@@ -8,6 +8,14 @@
         "category":  "General",
         "versions":  [
                          {
+                             "version":  "0.3.0.0",
+                             "changelog":  "Neu: Serien nach Ordnern. Extras laufen bei Alle abspielen nicht mehr zwischen Filmen und Folgen.",
+                             "targetAbi":  "12.4.0.0",
+                             "sourceUrl":  "https://raw.githubusercontent.com/beeper77/Jellyfin-FolderView/main/paketquelle/ordneransicht_0.3.0.0.zip",
+                             "checksum":  "c666d6f157a47d8859d1ed2dd0fdcbf5",
+                             "timestamp":  "2026-12-31T16:42:42Z"
+                         },
+                         {
                              "version":  "0.2.0.0",
                              "changelog":  "Neu: Filme nach Ordnern und Bücher nach Ordnern. Die Musikansicht bleibt unverändert.",
                              "targetAbi":  "12.4.0.0",
