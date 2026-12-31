@@ -8,6 +8,14 @@
         "category":  "General",
         "versions":  [
                          {
+                             "version":  "0.2.0.0",
+                             "changelog":  "Neu: Filme nach Ordnern und Bücher nach Ordnern. Die Musikansicht bleibt unverändert.",
+                             "targetAbi":  "12.4.0.0",
+                             "sourceUrl":  "https://raw.githubusercontent.com/beeper77/Jellyfin-FolderView/main/paketquelle/ordneransicht_0.2.0.0.zip",
+                             "checksum":  "c520ee2cd8fb45527ebfba9f391bfdf7",
+                             "timestamp":  "2026-12-31T14:56:23Z"
+                         },
+                         {
                              "version":  "0.1.0.0",
                              "changelog":  "Erster Prototyp",
                              "targetAbi":  "12.4.0.0",
