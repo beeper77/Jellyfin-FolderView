@@ -1,0 +1,20 @@
+[
+    {
+        "guid":  "0eaec824-bd8b-4871-aaa6-c7c26320ebca",
+        "name":  "Ordneransicht",
+        "description":  "Zeigt Medien so an, wie sie in Ordnern auf der Festplatte liegen. Es werden keine Einträge doppelt angelegt.",
+        "overview":  "Medien nach Ordnern durchsuchen und abspielen",
+        "owner":  "beeper77",
+        "category":  "General",
+        "versions":  [
+                         {
+                             "version":  "0.1.0.0",
+                             "changelog":  "Erster Prototyp",
+                             "targetAbi":  "12.4.0.0",
+                             "sourceUrl":  "https://raw.githubusercontent.com/beeper77/Jellyfin-FolderView/main/paketquelle/ordneransicht_0.1.0.0.zip",
+                             "checksum":  "34b8b7ee4aab4c4f9221ba1600143bdf",
+                             "timestamp":  "2026-12-31T10:22:18Z"
+                         }
+                     ]
+    }
+]
